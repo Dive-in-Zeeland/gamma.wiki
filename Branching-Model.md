@@ -15,3 +15,5 @@ We do not have out app in the production, so there is no need for such strict br
 3. Small change on `develop` => Commit to it directly
 4. Big change on `develop` => Make a `dev-***`, work + sometimes update from `develop`, pull request
 5. To bring changes from `develop` to `main`, do it through a new `release` branch
+
+Exceptions are allowed
